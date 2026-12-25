@@ -25,6 +25,7 @@ DIST = ROOT / "dist"
 REQUIRED_FILES = [
     "SKILL.md",
     "assets/brand-card-template.md",
+    "assets/brand-card.html",
     "references/brand-index.md",
     "references/brand-profile-schema.md",
     "references/output-templates.md",
@@ -40,6 +41,9 @@ REQUIRED_YAML_KEYS = [
     "description_zh",
     "description_en",
     "version",
+    "author",
+    "examples_zh",
+    "examples_en",
     "agent_created",
 ]
 
@@ -70,9 +74,11 @@ def main() -> int:
         rel = path.relative_to(ROOT).as_posix()
         if rel.startswith(".git/") or rel.startswith("dist/"):
             continue
+        if not rel.startswith(".github/") and len(Path(rel).parts) > 3:
+            errors.append(f"directory depth exceeds 2 levels (root/subdir/file): {rel}")
         if path.suffix.lower() in FORBIDDEN_EXT:
             errors.append(f"forbidden binary/copyright asset: {rel}")
-        if path.suffix.lower() == ".md":
+        if path.suffix.lower() in {".md", ".html"}:
             md_files.append(path)
             text = path.read_text(encoding="utf-8")
             for token in FORBIDDEN_TEXT:
@@ -86,6 +92,9 @@ def main() -> int:
                 target = (path.parent / image).resolve()
                 if not target.exists():
                     errors.append(f"broken image link {image!r} in {rel}")
+            for src in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', text):
+                if not src.startswith(("http://", "https://")) and "{" not in src:
+                    errors.append(f"local image reference in HTML {src!r} in {rel}")
 
     skill_md = ROOT / "SKILL.md"
     if skill_md.is_file():
@@ -100,6 +109,9 @@ def main() -> int:
                     errors.append(f"SKILL.md: missing/invalid YAML key {key}")
             if re.search(r"^\w+:\S", yaml_block, re.M):
                 errors.append("SKILL.md: YAML key must have a space after the colon")
+            dm = re.search(r"^display_name:\s*(.+)$", yaml_block, re.M)
+            if dm and ("/" in dm.group(1) or " " in dm.group(1)):
+                errors.append("SKILL.md: display_name must not contain '/' or space")
 
     archive = ROOT / "brand-archive"
     cards = sorted(p for p in archive.glob("*.md") if p.name != "README.md")
@@ -110,6 +122,11 @@ def main() -> int:
         for token in CARD_CHECKLIST:
             if token not in text:
                 errors.append(f"{card.name}: missing {token!r}")
+        if not card.with_suffix(".html").is_file():
+            errors.append(f"{card.name}: missing paired HTML version")
+    for html_card in sorted(archive.glob("*.html")):
+        if not html_card.with_suffix(".md").is_file():
+            errors.append(f"{html_card.name}: missing paired Markdown version")
 
     if errors:
         print("VALIDATION FAILED")
