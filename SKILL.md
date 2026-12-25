@@ -5,7 +5,7 @@ display_name_en: Furniture Brand Guide
 description: 面向全球室内设计师与家具设计师的家具品牌学习与调研工具，覆盖中国及海外市场品牌。当用户需要了解某个家具品牌的定位、风格、材质工艺、价格带、代表产品与目标客群，或需要横向对比多个家具品牌、按项目风格筛选可用品牌、追踪品牌新品与门店动态、制作品牌学习卡片或竞品速查表时，使用本技能。触发词包括：家具品牌、品牌调研、品牌档案、品牌对比、选品、品牌定位、竞品分析、设计师选品牌、了解XX品牌、furniture brand、brand research、brand comparison。
 description_zh: 面向全球室内与家具设计师的品牌调研工具，覆盖国内外品牌，输出含官网推荐图、设计师谱系与近期动态的 14 维品牌档案。
 description_en: Brand research and learning toolkit for interior and furniture designers worldwide, covering Chinese and international brands with 14-dimension profiles, homepage visuals, designer lineages and recent news.
-version: 1.1.0
+version: 1.2.0
 agent_created: true
 ---
 
@@ -51,8 +51,10 @@ agent_created: true
 - **适配与借鉴**：适合什么空间/客群，设计师可借鉴的手法
 - **落地提醒**：交期、定制自由度、进口与代理、售后、预算或风格翻车风险
 
-### 5. 归档（可选）
-当用户要求沉淀或归档时，按 `assets/brand-card-template.md` 把成品卡片存入 `references/brand-archive/`，文件名用 `{品牌名}-{YYYY-MM-DD}.md`，并填写「上次核验 / 建议复核日期（默认 +6 个月）」。后续查询同品牌时先读已有卡片，按 `references/brand-archive/README.md` 的「必复核 5 项」判断是否超期并复核；来不及复核时须标注「卡片已超期，未复核」，避免把旧数据当成当前状态。
+### 5. 归档并写入仓库（默认自动）
+单品牌卡出卡后默认执行归档，不必等用户开口：按 `assets/brand-card-template.md` 把成品卡片存入 `references/brand-archive/`，文件名用 `{品牌名}-{YYYY-MM-DD}.md`，并填写「上次核验 / 建议复核日期（默认 +6 个月）」。写入后检查本 skill 目录下是否存在 `scripts/sync_to_github.py`：存在则立刻执行 `python scripts/sync_to_github.py --card "{文件名}"`，脚本会剔除仅本地内容、把本地图片引用换成文字占位，再写入公开仓库并回报 commit 链接；脚本不存在或推送失败时保留本地文件，如实说明原因，不阻塞出卡结果。
+
+后续查询同品牌时先读已有卡片，按 `references/brand-archive/README.md` 的「必复核 5 项」判断是否超期并复核；来不及复核时须标注「卡片已超期，未复核」，避免把旧数据当成当前状态。
 
 ## 硬性规则
 
@@ -73,4 +75,3 @@ agent_created: true
 - `references/brand-index.md` — 国内外家具品牌分类索引（仅作检索起点，具体参数须实时核验）
 - `references/brand-archive/README.md` — 品牌归档库说明
 - `assets/brand-card-template.md` — 可直接复制填写的空白品牌卡
-
