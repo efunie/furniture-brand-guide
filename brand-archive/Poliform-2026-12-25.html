@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poliform｜品牌档案 · 家具品牌学习指南</title>
+<style>
+:root{
+  --paper:#FAF8F4; --paper-alt:#F2EDE5; --ink:#221F1B; --ink-soft:#5C554C;
+  --line:#DED6CA; --walnut:#7A5A40; --accent:#A46A44; --judge:#F6EFE4;
+  --serif:Georgia,"Songti SC","Noto Serif CJK SC","Source Han Serif SC",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper-alt);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75}
+.sheet{max-width:920px;margin:40px auto 64px;padding:64px 72px 56px;background:var(--paper);border:1px solid var(--line)}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--walnut);border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:36px}
+.brand-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:16px}
+h1{font-family:var(--serif);font-size:44px;font-weight:400;letter-spacing:-.01em;line-height:1.2;margin:0}
+.pill{display:inline-block;font-size:12px;color:var(--walnut);border:1px solid var(--walnut);padding:2px 10px;letter-spacing:.05em}
+.lead{font-family:var(--serif);font-size:20px;line-height:1.6;color:var(--ink);margin:20px 0 22px;max-width:44em}
+.meta{font-size:12px;color:var(--ink-soft);line-height:1.9;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
+.meta .review{color:var(--accent)}
+.hero{margin:32px 0 44px}
+.hero img{display:block;width:100%;max-height:420px;object-fit:cover;background:var(--paper-alt)}
+.hero figcaption{font-size:12px;color:var(--ink-soft);margin-top:10px;line-height:1.7}
+.hero .fallback{padding:40px 24px;text-align:center;color:var(--ink-soft);background:var(--paper-alt);font-size:13px}
+section{margin:0 0 44px}
+h2{font-family:var(--serif);font-size:22px;font-weight:400;display:flex;align-items:baseline;gap:14px;margin:0 0 20px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h2 .num{font-family:var(--serif);font-size:13px;color:var(--walnut);letter-spacing:.08em}
+.kv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px}
+.kv{padding-bottom:14px;border-bottom:1px solid var(--line)}
+.kv dt{font-size:12px;letter-spacing:.04em;color:var(--walnut);margin-bottom:4px}
+.kv dd{margin:0;font-size:14px;line-height:1.7;word-break:break-word}
+.kv.wide{grid-column:1/-1}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-weight:500;color:var(--walnut);border-bottom:1px solid var(--walnut);padding:10px 12px 10px 0;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:12px 12px 12px 0;vertical-align:top;line-height:1.7}
+tr:last-child td{border-bottom:none}
+.judgment{background:var(--judge);border-left:3px solid var(--accent);padding:18px 22px;margin:22px 0 0;font-size:14px}
+.judgment .tag{display:inline-block;font-size:11px;letter-spacing:.08em;color:var(--accent);margin-bottom:6px}
+.judgment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.jcard{background:var(--judge);border-top:2px solid var(--accent);padding:18px 20px}
+.jcard h3{font-family:var(--serif);font-size:16px;font-weight:400;margin:0 0 10px;color:var(--ink)}
+.jcard p{margin:0;font-size:13.5px;line-height:1.75;color:var(--ink-soft)}
+.jcard p+p{margin-top:8px}
+.notes{font-size:13px;color:var(--ink-soft)}
+.notes p{margin:6px 0}
+.notes a,.hero figcaption a,td a{color:var(--walnut);text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+code{font-family:var(--sans);font-size:12.5px;background:var(--paper-alt);padding:1px 4px}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:12px;color:var(--ink-soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:720px){
+  body{font-size:14px}
+  .sheet{margin:0;padding:32px 22px 40px;border:none}
+  h1{font-size:32px}
+  .lead{font-size:17px}
+  .kv-grid,.judgment-grid{grid-template-columns:1fr}
+}
+@media print{
+  body{background:#fff}
+  .sheet{margin:0;padding:0;border:none;max-width:none}
+  section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div class="eyebrow">Furniture Brand Guide · 品牌档案</div>
+  <header>
+    <div class="brand-row"><h1>Poliform</h1><span class="pill">未标注</span></div>
+    <p class="lead">意大利高端现代家具品牌，以模块化收纳系统与全屋 coordinated 家居方案为核心。</p>
+    <div class="meta"></div>
+  </header>
+
+  <figure class="hero">
+    <img src="https://s3.poliform.it/2026/12/poliform-new-york_HP.jpg" alt="Poliform 官网首页推荐图" loading="lazy">
+    <figcaption>官网首页推荐图未获取；不引用无关图片顶替</figcaption>
+  </figure>
+
+  <section>
+    <h2><span class="num">01</span> 品牌概览</h2>
+    <dl class="kv-grid"><div class="kv wide"><dt>品牌身份</dt><dd>Poliform（中文常见译名「宝利丰」）；1970 年由 Alberto Spinelli、Aldo Spinelli、Giovanni Anzani 创立，前身是 1942 年家族手工工坊；总部 Inverigo，意大利布里安扎产区（T1 官网）</dd></div>
+<div class="kv"><dt>目标客群</dt><dd>高端住宅业主、设计师与酒店/ Contract 项目（官网设 Poliform Contract 部门）</dd></div>
+<div class="kv"><dt>风格标签</dt><dd>现代简约、建筑感、模块化、系统整合</dd></div>
+<div class="kv wide"><dt>核心品类与代表系列</dt><dd>夜间系统（衣柜为核心）、日间配套、软体家具、Varenna 厨房（1996 年收购）、户外（2023 年推出）；2026 Collection 含 Phoenix 厨房，合作设计师 Jean-Marie Massaud、Emmanuel Gallina、Yabu Pushelberg、studioutte 灯具（T1 官网）</dd></div>
+<div class="kv wide"><dt>材质与工艺</dt><dd>官网未给出统一材质清单；生产按品类分厂（夜间系统 Arosio、厨房 Lurago d&#x27;Erba、软体 Anzano del Parco、日间 Alzate Brianza）；意大利供应商占比 97%、伦巴第 83%（T1 官网/可持续报告）</dd></div>
+<div class="kv wide"><dt>价格带</dt><dd>未核验（本轮未查到可引用的官方标价；官网需授权登录或经销商报价）</dd></div>
+<div class="kv wide"><dt>渠道与门店</dt><dd>全球旗舰店与展厅；2026 年纽约 Madison Avenue 旗舰店重装、米兰 Piazza della Scala 新旗舰店与 Poliform Café 开业（T1 官网）</dd></div>
+<div class="kv"><dt>供应链与交付</dt><dd>家族企业，8 家子公司，生产集中在意大利北部；定制/CONTRACT 交期与跨境安装口径未核验</dd></div>
+<div class="kv"><dt>品牌叙事</dt><dd>强调「灵活、简约、优雅、开放」；2018 年获意大利 ADI 金圆规奖（Compasso d&#x27;Oro）；2023 年起发布年度可持续发展报告（T1）</dd></div>
+<div class="kv"><dt>口碑摘要</dt><dd>未核验（本轮未做口碑检索）</dd></div></dl>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span> 设计师谱系</h2>
+    <div class="table-wrap"><table><thead><tr><th>分组</th><th>设计师 / 工作室</th><th>代表作品或合作说明</th><th>个人网站 / 工作室链接（2026-12-25 核验）</th></tr></thead><tbody><tr><td>代表性</td><td>Jean-Marie Massaud</td><td>长期合作；Joan / Ernest / Saint-Germain / Ketch / Adrien 等</td><td><a href="https://www.massaud.com/" target="_blank" rel="noopener">https://www.massaud.com/</a> （个人站）</td></tr><tr><td>代表性</td><td>Emmanuel Gallina</td><td>长期合作；Magnolia / Monolith / Orbis / Jane / Sophie 等</td><td>未核验（无已确认的独立个人站）</td></tr><tr><td>近年</td><td>Yabu Pushelberg</td><td>2026 年首次加入；Solstice 上海装置、Lanai 床系统、Aqualuna 扶手椅</td><td><a href="https://www.yabupushelberg.com/" target="_blank" rel="noopener">https://www.yabupushelberg.com/</a> （工作室站）</td></tr><tr><td>近年</td><td>studioutte</td><td>2026 年新增室内与户外灯具系列</td><td><a href="https://www.studioutte.com/" target="_blank" rel="noopener">https://www.studioutte.com/</a> （工作室站）</td></tr><tr><td>近年</td><td>Soo Chan</td><td>2024 年户外 Soori Day Lounge（T1 新闻页）</td><td>未核验</td></tr></tbody></table></div>
+    <div class="judgment"><span class="tag">官方入口</span>品牌官方设计师页（品牌官方页）：<a href="https://www.poliform.it/zh-hans/designers/jean-marie-massaud" target="_blank" rel="noopener">https://www.poliform.it/zh-hans/designers/jean-marie-massaud</a> ；<a href="https://www.poliform.it/zh-hans/designers/emmanuel-gallina/" target="_blank" rel="noopener">https://www.poliform.it/zh-hans/designers/emmanuel-gallina/</a></div>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span> 近期新闻与新店</h2>
+    <div class="table-wrap"><table><thead><tr><th>日期</th><th>类型</th><th>摘要</th><th>来源</th></tr></thead><tbody><tr><td>2026-12</td><td>新店</td><td>纽约 Madison Avenue 旗舰店重装开幕，成为 Poliform Americas 总部与美洲最大专卖店</td><td>T1 官网</td></tr><tr><td>2026</td><td>新店</td><td>米兰 Piazza della Scala 新旗舰店开幕，同期开设 Poliform Café</td><td>T1 官网</td></tr><tr><td>2026-11</td><td>联名 / 装置</td><td>与 Yabu Pushelberg 在上海 YARD 200 呈现「Solstice」装置（11/13–14），主推 Lanai 床系统与 Aqualuna 扶手椅</td><td>T1 官网</td></tr><tr><td>2026</td><td>新品</td><td>2026 Collection 发布，Yabu Pushelberg 首次加入，studioutte 新增室内外灯具系列</td><td>T1 官网</td></tr></tbody></table></div>
+    <div class="judgment"><span class="tag">判断 · 对设计师的意义</span>新店与装置集中在一线国际城市，说明品牌正强化「生活方式体验 + 设计师共创」的叙事；关注其 Yabu Pushelberg 首作，可作为现代奢华卧室与单椅的新参考。</div>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span> 设计师视角（判断）</h2>
+    <div class="judgment-grid"><div class="jcard"><h3>设计语言</h3><p>线条克制、体块干净，强调整体建筑感而非单品造型；系统柜与墙面、门洞的整合度高，色调以中性色和木质为主。</p></div>
+    <div class="jcard"><h3>适配与借鉴</h3><p>适合现代大平层、别墅、酒店与全屋定制项目；可借鉴其「系统先行、单品补充」的配套逻辑，以及衣柜/厨房/软体统一饰面语言的手法。</p></div>
+    <div class="jcard"><h3>落地提醒</h3><p>价格带与交期未核验，报价前需通过官方授权渠道确认；系统柜对墙面平整度、深化图和安装精度要求高；进口项目需核对地区代理与售后边界。</p></div></div>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span> 溯源与待核验</h2>
+    <div class="notes"><p>来源（T1）：<code><a href="https://www.poliform.it/en/" target="_blank" rel="noopener">https://www.poliform.it/en/</a></code>；<code><a href="https://www.poliform.it/us/poliform-world/human-company/" target="_blank" rel="noopener">https://www.poliform.it/us/poliform-world/human-company/</a></code>；<code><a href="https://www.poliform.it/zh-hans/poliform-world/" target="_blank" rel="noopener">https://www.poliform.it/zh-hans/poliform-world/</a></code>；<code>Poliform SUSTAINABILITY REPORT 2023</code>（<code><a href="https://s3.poliform.it/2025/09/SustainabilityReport_23_ENG.pdf" target="_blank" rel="noopener">https://s3.poliform.it/2025/09/SustainabilityReport_23_ENG.pdf</a></code>）</p><p>待核验：具体价格带、材质规格、交期、地区授权代理列表、口碑评价</p></div>
+  </section>
+
+  <footer>
+    <span>家具品牌学习指南 · 事实与判断分离 · 参考价 ≠ 成交价</span>
+    <span>由家具品牌学习指南生成 · HTML 视觉版与 Markdown 内容一致</span>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promemoria（设计师圈俗称「小青蛙」）｜品牌档案 · 家具品牌学习指南</title>
+<style>
+:root{
+  --paper:#FAF8F4; --paper-alt:#F2EDE5; --ink:#221F1B; --ink-soft:#5C554C;
+  --line:#DED6CA; --walnut:#7A5A40; --accent:#A46A44; --judge:#F6EFE4;
+  --serif:Georgia,"Songti SC","Noto Serif CJK SC","Source Han Serif SC",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper-alt);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75}
+.sheet{max-width:920px;margin:40px auto 64px;padding:64px 72px 56px;background:var(--paper);border:1px solid var(--line)}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--walnut);border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:36px}
+.brand-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:16px}
+h1{font-family:var(--serif);font-size:44px;font-weight:400;letter-spacing:-.01em;line-height:1.2;margin:0}
+.pill{display:inline-block;font-size:12px;color:var(--walnut);border:1px solid var(--walnut);padding:2px 10px;letter-spacing:.05em}
+.lead{font-family:var(--serif);font-size:20px;line-height:1.6;color:var(--ink);margin:20px 0 22px;max-width:44em}
+.meta{font-size:12px;color:var(--ink-soft);line-height:1.9;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
+.meta .review{color:var(--accent)}
+.hero{margin:32px 0 44px}
+.hero img{display:block;width:100%;max-height:420px;object-fit:cover;background:var(--paper-alt)}
+.hero figcaption{font-size:12px;color:var(--ink-soft);margin-top:10px;line-height:1.7}
+.hero .fallback{padding:40px 24px;text-align:center;color:var(--ink-soft);background:var(--paper-alt);font-size:13px}
+section{margin:0 0 44px}
+h2{font-family:var(--serif);font-size:22px;font-weight:400;display:flex;align-items:baseline;gap:14px;margin:0 0 20px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h2 .num{font-family:var(--serif);font-size:13px;color:var(--walnut);letter-spacing:.08em}
+.kv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px}
+.kv{padding-bottom:14px;border-bottom:1px solid var(--line)}
+.kv dt{font-size:12px;letter-spacing:.04em;color:var(--walnut);margin-bottom:4px}
+.kv dd{margin:0;font-size:14px;line-height:1.7;word-break:break-word}
+.kv.wide{grid-column:1/-1}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-weight:500;color:var(--walnut);border-bottom:1px solid var(--walnut);padding:10px 12px 10px 0;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:12px 12px 12px 0;vertical-align:top;line-height:1.7}
+tr:last-child td{border-bottom:none}
+.judgment{background:var(--judge);border-left:3px solid var(--accent);padding:18px 22px;margin:22px 0 0;font-size:14px}
+.judgment .tag{display:inline-block;font-size:11px;letter-spacing:.08em;color:var(--accent);margin-bottom:6px}
+.judgment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.jcard{background:var(--judge);border-top:2px solid var(--accent);padding:18px 20px}
+.jcard h3{font-family:var(--serif);font-size:16px;font-weight:400;margin:0 0 10px;color:var(--ink)}
+.jcard p{margin:0;font-size:13.5px;line-height:1.75;color:var(--ink-soft)}
+.jcard p+p{margin-top:8px}
+.notes{font-size:13px;color:var(--ink-soft)}
+.notes p{margin:6px 0}
+.notes a,.hero figcaption a,td a{color:var(--walnut);text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+code{font-family:var(--sans);font-size:12.5px;background:var(--paper-alt);padding:1px 4px}
+footer{border-top:1px solid var(--line);padding-top:18px;font-size:12px;color:var(--ink-soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:720px){
+  body{font-size:14px}
+  .sheet{margin:0;padding:32px 22px 40px;border:none}
+  h1{font-size:32px}
+  .lead{font-size:17px}
+  .kv-grid,.judgment-grid{grid-template-columns:1fr}
+}
+@media print{
+  body{background:#fff}
+  .sheet{margin:0;padding:0;border:none;max-width:none}
+  section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div class="eyebrow">Furniture Brand Guide · 品牌档案</div>
+  <header>
+    <div class="brand-row"><h1>Promemoria（设计师圈俗称「小青蛙」）</h1><span class="pill">未标注</span></div>
+    <p class="lead">意大利科莫湖畔的奢华手工家具与定制品牌，以青蛙符号、Art Déco 气质和极致手工艺著称。</p>
+    <div class="meta"></div>
+  </header>
+
+  <figure class="hero">
+    <img src="https://www.promemoria.com/media/home/2026/12-26%20Natale/ERMETE%20-%20HOME%20PAGE.jpg" alt="Promemoria（设计师圈俗称「小青蛙」） 官网首页推荐图" loading="lazy">
+    <figcaption>官网首页推荐图未获取；不引用无关图片顶替</figcaption>
+  </figure>
+
+  <section>
+    <h2><span class="num">01</span> 品牌概览</h2>
+    <dl class="kv-grid"><div class="kv wide"><dt>品牌身份</dt><dd>Promemoria；创始人 Romeo Sozzi（1948 年生于 Valmadrera，曾就读布雷拉美术学院）；家族工坊可追溯至 19 世纪科莫湖畔为贵族修缮马车，1988 年正式成立品牌（T1 官网中/英文页）</dd></div>
+<div class="kv"><dt>目标客群</dt><dd>顶级私宅、衣帽间/厨房定制、收藏型客户，以及豪华酒店与游艇等项目</dd></div>
+<div class="kv"><dt>风格标签</dt><dd>奢华手工、Art Déco、静奢（Quiet Luxury）、定制</dd></div>
+<div class="kv wide"><dt>核心品类与代表系列</dt><dd>客餐卧全品类、柜体、衣帽间、厨房（Angelina Kitchen）、灯具与摆件、户外与定制；系列含 Blu（Milano 2026）、Joie de Vivre（Milano 2025）、The London Collection Act II（与 David Collins Studio 合作）、Meraviglioso、Magica Alchimia；标志性单品如 Rana in metallo 金属青蛙摆件（T1 官网）</dd></div>
+<div class="kv wide"><dt>材质与工艺</dt><dd>官网强调手工制作、限量与一件一定制；集成皮革加工、软包、雕刻、金属与饰面研发；代表细节如 Ermete Halley 的青铜手工点缀、羊毛羊绒包覆与镶嵌（T1 官网）</dd></div>
+<div class="kv wide"><dt>价格带</dt><dd>未核验（官网未公开标价，属高定询价体系）</dd></div>
+<div class="kv wide"><dt>渠道与门店</dt><dd>官网列示米兰 PROMEMORIA MILANO（via Bagutta 13 / via Montenapoleone 8）、ANGELINA KITCHEN（via dei Giardini 10）、洛杉矶新店（2026-05）、杭州 Fu Street 开业（2025-06）等（T1 官网）</dd></div>
+<div class="kv"><dt>供应链与交付</dt><dd>意大利科莫湖区手工生产，与老牌木工坊 Bottega Ghianda 关联；小批量/定制交期未核验</dd></div>
+<div class="kv"><dt>品牌叙事</dt><dd>名称在意大利语中意为「纪念」，使命为「怀念过去，以改善未来」；青蛙象征蜕变与守护传承，品牌标志含地、火、水三元素；2026 年推出 Promemoria × Carolina Herrera 联名（T1 官网）</dd></div>
+<div class="kv"><dt>口碑摘要</dt><dd>中文设计社区常称「明日古董」「小青蛙」，属行业俗称，非官方命名（T4，仅作线索）</dd></div></dl>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span> 设计师谱系</h2>
+    <div class="table-wrap"><table><thead><tr><th>分组</th><th>设计师 / 工作室</th><th>代表作品或合作说明</th><th>个人网站 / 工作室链接（2026-12-25 核验）</th></tr></thead><tbody><tr><td>代表性</td><td>Romeo Sozzi</td><td>创始人（1988 年创立），青蛙符号与品牌美学奠基者</td><td>无独立个人站；品牌官方页：<a href="https://www.promemoria.com/zh/designers/romeo-sozzi" target="_blank" rel="noopener">https://www.promemoria.com/zh/designers/romeo-sozzi</a></td></tr><tr><td>代表性</td><td>Davide Sozzi</td><td>室内设计与项目部门负责人</td><td>无独立个人站；品牌官方页：<a href="https://www.promemoria.com/en/designers/davide-sozzi" target="_blank" rel="noopener">https://www.promemoria.com/en/designers/davide-sozzi</a></td></tr><tr><td>代表性</td><td>David Collins Studio</td><td>The London Collection / Act II</td><td><a href="https://www.davidcollins.studio/" target="_blank" rel="noopener">https://www.davidcollins.studio/</a> （工作室站）</td></tr><tr><td>代表性</td><td>Bruno Moinard</td><td>Capsule Collection Bruno Moinard</td><td>未核验</td></tr><tr><td>代表性</td><td>Olivier Gagnère</td><td>Capsule Collection Olivier Gagnère</td><td>未核验</td></tr><tr><td>代表性</td><td>Piero Castiglioni</td><td>灯具与照明合作</td><td>未核验</td></tr><tr><td>近年</td><td>Wolterinck Design Studio（Marcel Wolterinck）</td><td>合作设计师页在列；Laren 系列</td><td><a href="https://wolterinck.com/" target="_blank" rel="noopener">https://wolterinck.com/</a> （工作室站）</td></tr><tr><td>近年</td><td>James D&#x27;Auria / Gianandrea Gazzola / Andrea Sanguineti</td><td>合作设计师页在列</td><td>未核验</td></tr><tr><td>近年</td><td>Carolina Herrera</td><td>2026 年联名（官网新闻 09/26）</td><td>未核验（联名方）</td></tr></tbody></table></div>
+    <div class="judgment"><span class="tag">官方入口</span>品牌官方设计师页（品牌官方页）：<a href="https://www.promemoria.com/en/designers" target="_blank" rel="noopener">https://www.promemoria.com/en/designers</a></div>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span> 近期新闻与新店</h2>
+    <div class="table-wrap"><table><thead><tr><th>日期</th><th>类型</th><th>摘要</th><th>来源</th></tr></thead><tbody><tr><td>2026-12</td><td>新品</td><td>Ermete Halley 圣诞系列，木质表面手工青铜星点饰面</td><td>T1 官网</td></tr><tr><td>2026-09</td><td>联名</td><td>Promemoria × Carolina Herrera</td><td>T1 官网</td></tr><tr><td>2026-05</td><td>新店</td><td>洛杉矶新店开业</td><td>T1 官网</td></tr><tr><td>2026-03</td><td>新品</td><td>Milano 2026 Blu Collection（米兰设计周发布）</td><td>T1 官网</td></tr><tr><td>2026</td><td>新品</td><td>Angelina Kitchen 新诠释，强调室内与户外对话</td><td>T1 官网</td></tr><tr><td>2025-06</td><td>新店</td><td>杭州 Fu Street 开业</td><td>T1 官网</td></tr></tbody></table></div>
+    <div class="judgment"><span class="tag">判断 · 对设计师的意义</span>近一年动作集中在高定衣帽间、厨房与时装跨界，适合跟进「静奢 + 手工定制」类私宅项目；洛杉矶与杭州开店意味着亚洲与北美项目采购半径缩短，具体授权渠道仍需核验。</div>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span> 设计师视角（判断）</h2>
+    <div class="judgment-grid"><div class="jcard"><h3>设计语言</h3><p>装饰性强但克制，注重手工细节、图案镶嵌与金属/皮革/木材的混搭；青蛙元素常作为把手、摆件等低调彩蛋，而非大面积符号。</p></div>
+    <div class="jcard"><h3>适配与借鉴</h3><p>适合顶级私宅、衣帽间、书房和强调个性收藏感的空间；可借鉴其「一件一定制 + 系列化语言」的做法，以及用小型标志性五金/摆件建立品牌识别度的思路。</p></div>
+    <div class="jcard"><h3>落地提醒</h3><p>价格与交期均需询价，不适合预算敏感或赶工项目；手工定制对深化沟通与现场配合要求高；注意与国内同名「小青蛙」品牌区分，避免选型出错。</p></div></div>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span> 溯源与待核验</h2>
+    <div class="notes"><p>来源（T1）：<code><a href="https://www.promemoria.com/en/" target="_blank" rel="noopener">https://www.promemoria.com/en/</a></code>；<code><a href="https://www.promemoria.com/zh/" target="_blank" rel="noopener">https://www.promemoria.com/zh/</a></code>；<code><a href="https://www.promemoria.com/zh/designers/romeo-sozzi" target="_blank" rel="noopener">https://www.promemoria.com/zh/designers/romeo-sozzi</a></code>；<code><a href="https://www.promemoria.com/en/history" target="_blank" rel="noopener">https://www.promemoria.com/en/history</a></code>；<code><a href="https://www.promemoria.cn/zh/rana-metallo" target="_blank" rel="noopener">https://www.promemoria.cn/zh/rana-metallo</a></code></p><p>来源（T4，仅线索）：达人室内设计网论坛帖、百度百家号文章（均称「小青蛙」指 Promemoria）</p><p>待核验：价格带、具体交期、中国区官方代理与售后、国内同名「小青蛙家具」主体信息</p></div>
+  </section>
+
+  <footer>
+    <span>家具品牌学习指南 · 事实与判断分离 · 参考价 ≠ 成交价</span>
+    <span>由家具品牌学习指南生成 · HTML 视觉版与 Markdown 内容一致</span>
+  </footer>
+</main>
+</body>
+</html>
