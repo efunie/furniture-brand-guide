@@ -29,7 +29,7 @@ REQUIRED_FILES = [
     "references/brand-profile-schema.md",
     "references/output-templates.md",
     "references/research-workflow.md",
-    "references/brand-archive/README.md",
+    "brand-archive/README.md",
 ]
 
 REQUIRED_YAML_KEYS = [
@@ -101,7 +101,7 @@ def main() -> int:
             if re.search(r"^\w+:\S", yaml_block, re.M):
                 errors.append("SKILL.md: YAML key must have a space after the colon")
 
-    archive = ROOT / "references" / "brand-archive"
+    archive = ROOT / "brand-archive"
     cards = sorted(p for p in archive.glob("*.md") if p.name != "README.md")
     if not cards:
         errors.append("no brand archive cards found")
